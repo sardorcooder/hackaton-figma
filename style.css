@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+    height: 3710px;
+    max-width: 1400px;
+}
+.page {
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1400px;
+    height: 173px;
+}
+
+.section1 {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+
+.section2 {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+.section5_span {
+    border: 2px solid white;
+    width: 20px;
+    padding: 1px;
+    border-radius: 50%;
+    height: 20px;
+}
+.main_section5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section5_spanlar {
+    display: flex;
+    width: 88px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+    margin-top: 30px;
+}
+.inst {
+    top: 38px;
+    left: 1250px;
+    width: 48px;
+    height: 48px;
+}
+
+.vk {
+    width: 48px;
+    height: 48px;
+    top: 38px;
+    left: 1322px;
+}
+.main_df {
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+}
+.section3_images {
+    width: 569px;
+    height: 324px;
+}
+.main {
+    width: 1400px;
+    height: 401px;
+    background-image: url(images/image.png);
+    position: relative;
+}
+
+.section4_h2 {
+    margin-top: 38px;
+    font-size: 40px;
+    color: white;
+}
+
+.section4_btn {
+    background-color: #FF7D00;
+    padding: 10px;
+    width: 300px;
+    margin-top: 30px;
+    border-radius: 10px;
+    color: white;
+    font-size: 28px;
+    height: 61px;
+}
+
+.main_absalut {
+    position: absolute;
+    top: 260px;
+    right: 10px;
+}
+.section6 {
+    width: 1400px;
+    height: 233px;
+    background-color: #73E5FF;
+}
+
+.section6_h2 {
+    font-size: 36px;
+    margin-left: 10px;
+    margin-right: 100px;
+    color: black;
+}
+.section6_p {
+    font-size: 26px;
+    margin-left: 10px;
+    margin-right: 100px;
+    color: black;
+}
+
+.grid_h2 {
+    margin-top: 25px;
+    font-size: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.section_text {
+    margin-top: 50px;
+    width: 1400px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.grid_images {
+    margin-top: 40px;
+    width: 169px;
+    height: 147px;
+}
+
+.box3_images {
+    width: 185px;
+    height: 184px;
+}
+
+
+.section_grid {
+    width: 1400px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.box1_h2 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.box_images {
+    width: 1400px;
+    margin-left: 50px;
+    margin-right: 50px;
+    position: relative;
+    margin-top: 50px;
+    height: 500px;
+}
+
+.box_images2 {
+    position: absolute;
+    top: 1630px;
+    right: 1000px;
+}
+
+.box2_h2 {
+    margin-top: 20px;
+    margin-top: 20px;
+}
+.text_p {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.a {
+    display: flex;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.box4_images {
+    margin-top: 25px;
+    width: 185px;
+    height: 184px;
+}
+
+
+.section_input {
+    display: flex;
+    flex-wrap: wrap;
+    width: 599px;
+    height: 42px;
+    margin-top: 20px;
+}
+.section_message {
+    width: 599px;
+    height: 155px;
+    margin-top: 20px;
+}
+
+.section_df {
+    display: flex;
+    align-items: center;
+    column-gap: 30px;
+}
+
+.section_btn {
+    border-radius: 10px;
+    background-color: #FF7D00;
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    margin-top: 15px;
+    width: 291px;
+    height: 61px;
+    font-size: 30px;
+    border: 2px solid #FF7D00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer_p {
+    margin-left: 25px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.footer_images {
+    width: 208px;
+}
+
+.footer {
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-left: 50px;
+    padding-top: 50px;
+    width: 1400px;
+    height: 211px;
+    background-color: #E4E4E4;
+}
+.footer_a {
+    margin-left: 25px;
+    color: #00636D;
+}
+
+.text_images {
+    margin-top: 30px;
+    margin-left: 20px;
+    width: 30px;
+}
+.icon {
+    color: #333333;
+    margin-left: 15px;
+    margin-top: 40px;
+}
+.text_h2 {
+    color: #333333;
+    margin-left: 15px;
+}
+.box2_text {
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+.section_box2 {
+    background-color: white;
+    width: 672px;
+    height: 427px;
+}
+
+.box2_text {
+    color: #00636D;
+}
+
+.section_form {
+    background-image: url(images/image.png);
+    width: 1400px;
+    height: 481px;
+    padding: 25px;
+    color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+}
